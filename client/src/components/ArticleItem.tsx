@@ -18,7 +18,7 @@ function ArticleItem({ item }: { item: NewsArticle }) {
         alt=""
         aspectRatio="16 / 9"
         bg={surface.light}
-        fallback="tabler:news"
+        fallbackIcon="tabler:news"
         fit="cover"
         flexShrink="0"
         overflow="hidden"
